@@ -19,7 +19,7 @@ Aside from cost, there are more reasons why this is important
 
 # Objective
 
-- Finding the use good use case of SLM
+- Finding the good use case of SLM
   - Extractor? Word Recognition? Auto-complete?
   - Some classification? Simple text generation?
   - Summarization? (document, conversation, meeting)
