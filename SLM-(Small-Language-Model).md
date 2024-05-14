@@ -41,7 +41,8 @@ Aside from cost, there are more reasons why this is important
 
 # Budgeting
 
-In the initial discussion, we want the SLM to deploy to Apple Mac Mini M2 (or M4 when it comes out).
+In the initial discussion, we want the SLM to deploy to _Apple Mac Mini M2_ (or M4 when it comes out).
+Thus, the initial budget is allocated for the target machine
 
 # Where to start
 
