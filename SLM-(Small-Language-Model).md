@@ -57,4 +57,5 @@ Thus, the initial budget is allocated for the target machine
 
 - [Learning the estimated capability of the Language model with different sizes](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
 - [Technical report of Phi-3](https://arxiv.org/pdf/2404.14219)
+- [Apple Ajax LLM](https://www.reddit.com/r/ios/comments/1cj77a5/siri_for_ios_18_to_gain_massive_ai_upgrade_via/)
 - [Role model paper](https://arxiv.org/pdf/2312.13951)
