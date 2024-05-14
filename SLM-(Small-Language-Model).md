@@ -19,6 +19,10 @@ Aside from cost, there are more reasons why this is important
 
 # Objective
 
+- Comparing/Finding good SLM
+  - [Tiny but mighty: The Phi-3 small language models with big potential](https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/)
+  - [Introducing Meta Llama 3: The most capable openly available LLM to date](https://ai.meta.com/blog/meta-llama-3/)
+  - ...
 - Finding the good use case of SLM
   - Extractor? Word Recognition? Auto-complete?
   - Some classification? Simple text generation?
@@ -48,5 +52,4 @@ Thus, the initial budget is allocated for the target machine
 
 - [Learning the estimated capability of the Language model with different sizes](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
 - [Technical report of Phi-3](https://arxiv.org/pdf/2404.14219)
-- [Tiny but mighty: The Phi-3 small language models with big potential](https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/)
 - [Role model paper](https://arxiv.org/pdf/2312.13951)
