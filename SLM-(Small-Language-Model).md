@@ -6,12 +6,19 @@ Forget about running it on the CSIM server. We do not even have a resource to ru
 Thus, any cloud LLM provider is losing their money to try to hook you to the service.
 
 Recently (probably a long while), we have been interested in finding a smaller model that can achieve a smaller task. 
-Thus Small Language Model (SLM) term is defined.
+Thus the Small Language Model (SLM) term is defined.
 
 # Objective
 
 - Finding the use good use case of SLM
-  - sdfsf
-- Finding the way to fine-tune SLM
+  - Extractor? Word Recognition? Auto-complete?
+  - Some classification? Simple text generation?
+  - Summarization? (document, conversation, meeting)
+  - Can it even do RAG?
+- How to train the SLM or new language support
+  - Fine-tuning with a huge dataset
+  - Translate the input text to English
+  - Mapping/Translating tokenizer from local language to English language (https://arxiv.org/pdf/2311.05741)
+  - Knowledge Distillation
 - Compare not only the accuracy but also the cost of ownership (power usage, latency, server)
-- 
+
