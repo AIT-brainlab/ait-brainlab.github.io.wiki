@@ -23,6 +23,10 @@ Aside from cost, there are more reasons why this is important
   - [Tiny but mighty: The Phi-3 small language models with big potential](https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/)
   - [Introducing Meta Llama 3: The most capable openly available LLM to date](https://ai.meta.com/blog/meta-llama-3/)
   - ...
+- Find a good way to train a certain type of data (document, dialog)
+  - Amount of data
+  - Preprocessing
+  - frame as QA?
 - Finding the good use case of SLM
   - Extractor? Word Recognition? Auto-complete?
   - Some classification? Simple text generation?
