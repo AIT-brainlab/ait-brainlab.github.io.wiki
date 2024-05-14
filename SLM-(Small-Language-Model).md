@@ -20,6 +20,9 @@ Thus the Small Language Model (SLM) term is defined.
   - Translate the input text to English
   - Mapping/Translating tokenizer from local language to English language (https://arxiv.org/pdf/2311.05741)
   - Knowledge Distillation
+- Optimizing memory usage
+  - [FlashAttention](https://tridao.me/publications/flash2/flash2.pdf)
+  - Quantization (16FP, 8bit, 4bit)?
 - Compare not only the accuracy but also the cost of ownership (power usage, latency, server)
 - Deploying
   - Do we need to convert the model to ONNX?
