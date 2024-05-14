@@ -21,7 +21,15 @@ Thus the Small Language Model (SLM) term is defined.
   - Mapping/Translating tokenizer from local language to English language (https://arxiv.org/pdf/2311.05741)
   - Knowledge Distillation
 - Compare not only the accuracy but also the cost of ownership (power usage, latency, server)
+- Deploying
+  - Do we need to convert the model to ONNX?
+  - Laptop with NPU. Mac M1-M3, Windows with new Intel CPU, Relatively new smartphone.
+  - Server with decent CUDA GPU. Nvidia 4060ti?, 
+  - Server with decent OpenGL GPU. AMD some Radeon?
+
 
 # Where to start
 
-[Learning the estimated capability of the Language model with different size](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
+- [Learning the estimated capability of the Language model with different size](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
+- [Technical report of Phi-3](https://arxiv.org/pdf/2404.14219)
+- [Tiny but mighty: The Phi-3 small language models with big potential](https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/)
