@@ -45,6 +45,8 @@ Aside from cost, there are more reasons why this is important
 - Deploying
   - Do we need to convert the model to ONNX?
   - Laptop with NPU. Mac M1-M3, Windows with new Intel CPU, Relatively new smartphone.
+    - [Apple CoreML](https://developer.apple.com/machine-learning/core-ml/)
+    - [ONNX](https://onnxruntime.ai)
   - Server with decent CUDA GPU. Nvidia 4060ti?, 
   - Server with decent OpenGL GPU. AMD some Radeon?
 
