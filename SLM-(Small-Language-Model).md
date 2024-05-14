@@ -8,6 +8,15 @@ Thus, any cloud LLM provider is losing their money to try to hook you to the ser
 Recently (probably a long while), we have been interested in finding a smaller model that can achieve a smaller task. 
 Thus the Small Language Model (SLM) term is defined.
 
+## Why?
+
+Aside from cost, there are more reasons why this is important
+
+1. The integration of the Neural Processing Unit in CPU (SoC): This enables portable devices like laptops and Smartphones to run the Deep Learning model more effectively. The trend from cloud LLM will eventually become finding the balance between Local SLM and cloud LLM
+2. Local mean privacy: Obviously. 
+3. Accessibility and cost: These two come together. When the cost of ownership is low, the adoption is much more feasible. 
+4. Practicality: As mentioned above, today all cloud LLM providers are losing their money. Offloading the task to a local device makes AI more practical. 
+
 # Objective
 
 - Finding the use good use case of SLM
