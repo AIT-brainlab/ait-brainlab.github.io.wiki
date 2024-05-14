@@ -27,6 +27,7 @@ Aside from cost, there are more reasons why this is important
   - Amount of data
   - Preprocessing
   - frame as QA?
+  - Can we asset the quality of dataset so we can estimate the outcome performance
 - Finding the good use case of SLM
   - Extractor? Word Recognition? Auto-complete?
   - Some classification? Simple text generation?
