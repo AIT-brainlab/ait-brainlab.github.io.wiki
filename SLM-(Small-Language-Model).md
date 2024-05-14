@@ -30,6 +30,7 @@ Thus the Small Language Model (SLM) term is defined.
 
 # Where to start
 
-- [Learning the estimated capability of the Language model with different size](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
+- [Learning the estimated capability of the Language model with different sizes](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
 - [Technical report of Phi-3](https://arxiv.org/pdf/2404.14219)
 - [Tiny but mighty: The Phi-3 small language models with big potential](https://news.microsoft.com/source/features/ai/the-phi-3-small-language-models-with-big-potential/)
+- [Role model paper](https://arxiv.org/pdf/2312.13951)
