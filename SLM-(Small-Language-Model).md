@@ -39,6 +39,9 @@ Aside from cost, there are more reasons why this is important
   - Server with decent CUDA GPU. Nvidia 4060ti?, 
   - Server with decent OpenGL GPU. AMD some Radeon?
 
+# Budgeting
+
+In the initial discussion, we want the SLM to deploy to Apple Mac Mini M2 (or M4 when it comes out).
 
 # Where to start
 
