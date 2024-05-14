@@ -22,3 +22,6 @@ Thus the Small Language Model (SLM) term is defined.
   - Knowledge Distillation
 - Compare not only the accuracy but also the cost of ownership (power usage, latency, server)
 
+# Where to start
+
+[Learning the estimated capability of the Language model with different size](https://learn.deeplearning.ai/courses/getting-started-with-mistral/lesson/4/model-selection)
