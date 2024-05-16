@@ -3,9 +3,9 @@
 We know LLM (Large Language Model) is the best. There is a correlation between the size of the model and its capability.
 However, big LLM is extremely expensive to run.
 Forget about running it on the CSIM server. We do not even have a resource to run GPT-4.
-Thus, any cloud LLM provider is losing their money to try to hook you to the service.
+Thus, any cloud LLM provider is losing money to hook you to the service.
 
-Recently (probably a long while), we have been interested in finding a smaller model that can achieve a smaller task. 
+Recently (probably a long while), we have been interested in finding a smaller model to achieve a smaller task. 
 Thus the Small Language Model (SLM) term is defined.
 
 ## Why?
@@ -14,8 +14,8 @@ Aside from cost, there are more reasons why this is important
 
 1. **The integration of the Neural Processing Unit in CPU (SoC):** This enables portable devices like laptops and Smartphones to run the Deep Learning model more effectively. The trend from cloud LLM will eventually become finding the balance between Local SLM and cloud LLM
 2. **Local mean privacy:** Obviously. 
-3. **Accessibility and cost:** These two come together. When the cost of ownership is low, the adoption is much more feasible. 
-4. **Practicality:** As mentioned above, today all cloud LLM providers are losing their money. Offloading the task to a local device makes AI more practical. 
+3. **Accessibility and cost:** These two come together. When the cost of ownership is low, adoption is much more feasible. 
+4. **Practicality:** As mentioned above, all cloud LLM providers are losing money today. Offloading the task to a local device makes AI more practical. 
 
 # Objective
 
@@ -27,7 +27,7 @@ Aside from cost, there are more reasons why this is important
   - Amount of data
   - Preprocessing
   - frame as QA?
-  - Can we asset the quality of dataset so we can estimate the outcome performance
+  - Can we assess the quality of the dataset so we can estimate the outcome performance
 - Finding the good use case of SLM
   - Extractor? Word Recognition? Auto-complete?
   - Some classification? Simple text generation?
@@ -49,6 +49,8 @@ Aside from cost, there are more reasons why this is important
     - [ONNX](https://onnxruntime.ai)
   - Server with decent CUDA GPU. Nvidia 4060ti?, 
   - Server with decent OpenGL GPU. AMD some Radeon?
+- Optimization (speed)
+  - [Weight out with block sparsity](https://pytorch.org/blog/speeding-up-vits/?hss_channel=lcp-78618366)
 
 # Budgeting
 
